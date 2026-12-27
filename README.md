@@ -1,5 +1,10 @@
 # EMBER — Wildfire Simulation & Spatial Risk Lab | Day 24/60
 
+[![Watch the demo](media/poster.jpg)](media/demo.mp4)
+
+▶ **[Watch the demo video](media/demo.mp4)**
+
+
 A Streamlit educational wildfire-spread simulator using a stochastic cellular automaton and synthetic vegetation/moisture terrain. **Not for real-world wildfire prediction or emergency decisions.**
 
 ## Run (Windows / Python 3.10)
